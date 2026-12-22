@@ -1,0 +1,4 @@
+Work photos:  work1.jpg to work6.jpg (square)
+Backgrounds:  bg1.jpg (top), bg2.jpg, bg3.jpg (wide, about 1920x1080)
+Team photos:  member1.jpg to member5.jpg (portrait 3:4)
+Names are lowercase and case sensitive. Keep each under about 400 KB.
